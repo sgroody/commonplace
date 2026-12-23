@@ -45,5 +45,6 @@ h1,h2,h3,h4{font-weight:400;line-height:1.25;text-wrap:balance}
 .doc table{border-collapse:collapse;display:block;overflow-x:auto;font-size:.9rem}
 .doc th,.doc td{text-align:left;vertical-align:top;padding:.5rem .7rem;border-bottom:1px solid var(--rule)}
 .doc hr{border:0;border-top:1px solid var(--rule);margin:2.5rem 0}
+.doc img{display:block;max-width:100%;height:auto;margin:.6rem 0 1rem}
 .status{color:var(--soft);font-style:italic}
 @media(max-width:62rem){.doc{grid-template-columns:minmax(0,42rem);gap:1.5rem;padding-top:1.5rem}.doc nav{position:static;max-height:none}}
