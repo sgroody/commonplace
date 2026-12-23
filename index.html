@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f5efe1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#191613" media="(prefers-color-scheme: dark)">
+<title>Commonplace</title>
+<link rel="icon" href="icon.svg"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+</head>
+<body class="lock">
+<main>
+  <h1>Commonplace</h1>
+  <form id="f">
+    <input type="text" name="username" autocomplete="username" value="commonplace" hidden>
+    <label for="p">Password</label>
+    <div class="row"><input id="p" name="password" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required autofocus><button id="b">Open</button></div>
+    <label class="keep"><input id="k" type="checkbox" checked> Stay signed in on this device</label>
+    <p id="m" role="status" aria-live="polite"></p>
+  </form>
+  <noscript><p>This page needs JavaScript to unlock.</p></noscript>
+</main>
+<script src="vault.js"></script><script src="lock.js"></script>
+</body>
+</html>
